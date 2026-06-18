@@ -14,7 +14,7 @@ Flutter Developer • Problem Solver
 
 ## About Me
 
-Computer Science & Artificial Intelligence graduate passionate about building mobile applications and creating seamless user experiences.
+Computer Science & Artificial Intelligence graduate and Flutter Developer with 2+ years of hands-on experience building mobile applications and continuously improving software engineering skills.
 
 Focused on developing scalable Flutter applications, integrating APIs, and applying clean architecture principles to deliver maintainable and efficient solutions.
 
@@ -26,75 +26,14 @@ Currently exploring advanced mobile application design and scalable systems.
 
 ```txt
 Flutter • Dart • Cubit • Bloc
+GoRouter • Shared Preferences
+Dependency Injection (GetIt)
 REST APIs • Firebase • Hive
 Clean Architecture • MVVM
 Git • GitHub • Postman
 C++ • Data Structures • Algorithms
 ```
 
----
-
-## Featured Projects
-
-### Dwayee 💊
-
-Healthcare mobile application designed to improve medicine and pharmacy accessibility.
-
-Features:
-
-* API Integration
-* OCR Search by Image
-* Authentication
-* State Management
-* Real-time Chat
-* Saved Items & User Interaction
-* Responsive UI
-
-Stack:
-Flutter • Cubit • Laravel
-
----
-
-### GradTrack 🎓
-
-Cross-platform graduation tracking application.
-
-Features:
-
-* Role-Based Access
-* Firebase Authentication
-* Cloud Firestore
-* Real-time Group Chat
-* Group Management
-* Responsive UI
-
-Stack:
-Flutter • Cubit • Firebase
-
----
-
-### Masrofy 💸
-
-Expense tracking application.
-
-Features:
-
-* Expense Management
-* Data Storage using Cloud Firestore
-* Firebase Authentication
-* Dynamic UI Updates
-* Local Session Persistence
-
-Stack:
-Flutter • Firebase
-
----
-
-## Community
-
-**Problem Solving Mentor — ICPC Community (SVNU)**
-
-Guided students in competitive programming and problem-solving using platforms such as Codeforces, VJudge, and LeetCode.
 
 ---
 
